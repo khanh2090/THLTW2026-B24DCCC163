@@ -1,5 +1,4 @@
-﻿
-﻿export default [
+﻿﻿export default [
 	{
 		path: '/user',
 		layout: false,
@@ -44,13 +43,11 @@
 		component: './TodoList',
 	},
 	{
-		path : '/dat-lich-dich-vu',
-		name: 'Đặt lịch dịch vụ',
-		icon: 'CalendarOutlined',
-		component: './datlichdichvu'
+		path: '/bang-tot-nghiep',
+		name: 'Bằng Tốt Nghiệp',
+		icon: 'FileDoneOutlined',
+		component: './bangtotnghiep'
 	},
-	
-	
 
 	// DANH MUC HE THONG
 	// {
@@ -105,4 +102,3 @@
 		component: './exception/404',
 	},
 ];
-// test
