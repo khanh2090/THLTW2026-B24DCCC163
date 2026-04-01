@@ -1,4 +1,5 @@
-﻿﻿export default [
+﻿﻿
+﻿export default [
 	{
 		path: '/user',
 		layout: false,
@@ -43,12 +44,11 @@
 		component: './TodoList',
 	},
 	{
-		path: '/bang-tot-nghiep',
-		name: 'Bằng Tốt Nghiệp',
-		icon: 'FileDoneOutlined',
-		component: './bangtotnghiep'
+    path: '/quan-ly-clb',
+    name: 'Quản lý CLB',
+    icon: 'TeamOutlined',
+    component: './clubmanagement'
 	},
-
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
