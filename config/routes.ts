@@ -1,5 +1,4 @@
-﻿﻿
-﻿export default [
+﻿﻿﻿export default [
 	{
 		path: '/user',
 		layout: false,
@@ -44,10 +43,10 @@
 		component: './TodoList',
 	},
 	{
-    path: '/quan-ly-clb',
-    name: 'Quản lý CLB',
-    icon: 'TeamOutlined',
-    component: './clubmanagement'
+		path: '/du-lich',
+		name: 'Du Lịch',
+		icon: 'ScheduleOutlined',
+		component: './DuLich',
 	},
 	// DANH MUC HE THONG
 	// {
