@@ -1,6 +1,4 @@
-﻿﻿﻿import component from "@/locales/en-US/component";
-
-export default [
+﻿﻿﻿export default [
 	{
 		path: '/user',
 		layout: false,
@@ -45,10 +43,10 @@ export default [
 		component: './TodoList',
 	},
 	{
-		path: '/quan-li-phong-hoc',
-		name: 'Quản lí phòng học',
-		icon: 'BookOutlined',
-		component: './quanliphonghoc',
+		path: '/blog-ca-nhan',
+		name: 'Blog Cá Nhân',
+		icon: 'PictureOutlined',
+		component: './blogcanhan',
 	},
 	
 	// DANH MUC HE THONG
