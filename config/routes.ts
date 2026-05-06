@@ -43,10 +43,10 @@
 		component: './TodoList',
 	},
 	{
-		path: '/blog-ca-nhan',
-		name: 'Blog Cá Nhân',
-		icon: 'PictureOutlined',
-		component: './blogcanhan',
+		path: '/theo-doi-cong-viec',
+		name: 'Theo dõi công việc',
+		icon: 'UnorderedListOutlined',
+		component: './theodoicvcanhan',
 	},
 	
 	// DANH MUC HE THONG
